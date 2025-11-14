@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Luna Cycle - Seu Companheiro Menstrual",
+  title: "Florar - Seu Companheiro Menstrual",
   description: "App inteligente para acompanhar seu ciclo menstrual com IA personalizada, conteúdo educativo e dicas de bem-estar",
   keywords: "ciclo menstrual, saúde feminina, menstruação, ovulação, bem-estar, IA",
 };

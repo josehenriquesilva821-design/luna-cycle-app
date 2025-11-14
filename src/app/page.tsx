@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useEffect } from 'react'
-import { Calendar, Heart, MessageCircle, BookOpen, Settings, User, Crown, BarChart3, Star, LogOut, Sparkles } from 'lucide-react'
+import { Calendar, MessageCircle, BookOpen, Settings, User, Crown, BarChart3, Star, LogOut, Sparkles } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
@@ -182,12 +182,12 @@ export default function Home() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-600 rounded-full flex items-center justify-center">
-                <Heart className="w-6 h-6 text-white" />
+              <div className="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-600 rounded-full flex items-center justify-center text-2xl">
+                🌸
               </div>
               <div>
                 <h1 className="text-2xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
-                  Luna Cycle
+                  Florar
                 </h1>
                 <p className="text-sm text-gray-600">
                   Olá, {getDisplayName()}! 
@@ -283,7 +283,7 @@ export default function Home() {
           <Card className="bg-gradient-to-b from-white to-purple-50/50 border-purple-100">
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
-                <Heart className="w-5 h-5 text-pink-500" />
+                <span className="text-xl">🌸</span>
                 Como você está?
               </CardTitle>
             </CardHeader>
@@ -333,7 +333,7 @@ export default function Home() {
               <span className="hidden sm:inline">Aprenda</span>
             </TabsTrigger>
             <TabsTrigger value="wellness" className="flex items-center gap-2 data-[state=active]:bg-green-100 data-[state=active]:text-green-700">
-              <Heart className="w-4 h-4" />
+              <span className="text-base">🌸</span>
               <span className="hidden sm:inline">Bem-estar</span>
             </TabsTrigger>
             <TabsTrigger value="chat" className="flex items-center gap-2 data-[state=active]:bg-blue-100 data-[state=active]:text-blue-700">
